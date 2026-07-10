@@ -25,7 +25,7 @@ while True:
     current_amps = random.uniform(40.0, 55.0)
     current_temperature = random.uniform(60.0, 80.0)
 
-    print(f"\n[Anlık Durum] Akım: {current_amps:.1f}A | Sıcaklık: {current_temperature:.1f}°C")
+    print(f"\n[Status] Ampere: {current_amps:.1f}A | Temperature: {current_temperature:.1f}°C")
 
     if current_amps > max_amps:
         print("WARNING! Over amps detected!")
